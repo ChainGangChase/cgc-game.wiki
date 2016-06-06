@@ -7,4 +7,4 @@
 
 1. Optionally, you may install [gradle v2.13](http://exponential.io/blog/2015/03/30/install-gradle-on-ubuntu-linux/) for Linux. But if you'd rather not, the bundled gradle wrappers will take care of everything for you.
 
-1. Proceed to Usage : Linux
+1. Proceed to [Usage : Linux](https://github.com/ChainGangChase/cgc-game/wiki/Usage-%3A-Linux)

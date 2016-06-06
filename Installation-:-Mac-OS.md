@@ -7,4 +7,4 @@
 
 1. Optionally, you may install [gradle v2.13](https://www.jayway.com/2013/05/12/getting-started-with-gradle/) for Mac. But if you'd rather not, the bundled gradle wrappers will take care of everything for you.
 
-1. Proceed to Usage : Mac OS
+1. Proceed to [Usage : Mac OS](https://github.com/ChainGangChase/cgc-game/wiki/Usage-%3A-Mac-OS)

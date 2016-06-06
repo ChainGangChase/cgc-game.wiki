@@ -7,4 +7,4 @@
 
 1. Optionally, you may install [gradle v2.13](http://www.bryanlor.com/blog/gradle-tutorial-how-install-gradle-windows) for Windows. But if you'd rather not, the bundled gradle wrappers will take care of everything for you.
 
-1. Proceed to Usage : Windows
+1. Proceed to [Usage : Windows](https://github.com/ChainGangChase/cgc-game/wiki/Usage-%3A-Windows)
